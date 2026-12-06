@@ -1,1156 +1,1088 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
 
 <head>
   <meta charset="utf-8">
-  <title>Rahul Suresh | Portfolio </title>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <meta content="Rahul Suresh" name="keywords">
-  <meta
-    content="Rahul Suresh | Portfolio. SDE @ Jio | Front-end Developer | MERN* | Technophile | Keyboardist | Voyager"
-    name="description">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rahul Suresh Kumar | Staff / SDE III — Frontend & Design Systems Architect</title>
+  <meta name="description"
+    content="Rahul Suresh Kumar — Software Development Engineer III at Verizon. Specializing in React 19, Design Systems, Micro-Frontends, Core Web Vitals, and AI-Driven Frontend Engineering.">
+  <meta name="keywords"
+    content="Rahul Suresh Kumar, SDE III, Frontend Architect, Design Systems, React 19, TypeScript, Next.js, Verizon, Chennai">
 
-  <!-- Favicons -->
+  <!-- Favicons (Preserved from your assets) -->
   <link href="img/my_circle_logo.png" rel="icon">
   <link href="img/apple-touch-icon.png" rel="apple-touch-icon">
 
-  <!-- Bootstrap CSS File -->
-  <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Modern Typography: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
 
-  <!-- Libraries CSS Files -->
   <link href="lib/font-awesome/css/font-awesome.min.css" rel="stylesheet">
-  <link href="lib/animate/animate.min.css" rel="stylesheet">
-  <link href="lib/ionicons/css/ionicons.min.css" rel="stylesheet">
-  <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-  <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
 
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.0.0/animate.min.css" />
+  <!-- Crisp Vector Icons (Lucide) -->
+  <script src="https://unpkg.com/lucide@latest"></script>
 
-  <!-- Main Stylesheet File -->
+  <!-- Main Stylesheet -->
   <link href="css/style.css" rel="stylesheet">
-
-  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
-
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-172985538-1"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-
-    gtag('config', 'UA-172985538-1');
-  </script>
-
-
 </head>
 
-<body id="page-top">
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <canvas id="aiParticleField" class="ai-particle-field" aria-hidden="true"></canvas>
 
-  <!--/ Nav Star /-->
-  <nav class="navbar navbar-b navbar-trans navbar-expand-md fixed-top" id="mainNav">
-    <div class="container">
-      <a class="navbar-brand js-scroll" href="#page-top" aria-label="navbar"></a>
-      <span><img src="img/my_circle_logo.png" width="70" height="60" class="navbar-toggler collapsed my_circle"
-          data-toggle="collapse" data-target="#navbarDefault" alt="circle logo">
-        <!-- <button class="navbar-toggler collapsed" type="button" data-toggle="collapse" data-target="#navbarDefault"
-        aria-controls="navbarDefault" aria-expanded="true" aria-label="Toggle navigation">
-      </button> -->
-      </span>
-      <div class="navbar-collapse collapse justify-content-center" id="navbarDefault">
-        <ul class="navbar-nav animate__animated animate__flipInX">
-          <li class="nav-item">
-            <a class="nav-link js-scroll active" href="#home" aria-label="navbar items">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll" href="#about" aria-label="navbar items">About</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll" href="#service" aria-label="navbar items">Services</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll" href="#accomplishments" aria-label="navbar items">Accomplishments</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll" href="#work" aria-label="navbar items">Accolades</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll" href="#blog" aria-label="navbar items">Projects</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll" href="#contact" aria-label="navbar items">Contact</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-  <!--/ Nav End /-->
-
-  <!--/ Intro Skew Star /-->
-  <div id="home" class="intro route bg-image" style="background-image: url(img/bg.jpeg)">
-    <div class="overlay-itro"></div>
-    <div class="intro-content display-table">
-      <div class="table-cell">
-        <div class="container">
-          <!-- <p class="display-6 color-d">Hello<span style="color:#79d70f">!</span></p> -->
-          <h1 class="intro-title mb-4 animate__animated animate__jackInTheBox animate__delay-1s">I<span
-              style="color:#79d70f">'</span>m Rahul Suresh<span style="color:#79d70f">.</span></h1>
-          <p class="intro-subtitle"><span class="text-slider-items">MERN Stack Developer, In Love with Javascript ❤ ,
-              Technology Enthusiast</span><strong class="text-slider"></strong></p>
-          <!-- <p class="intro-title mb-4 animate__animated animate__jackInTheBox animate__delay-2s">
-            <center>
-              <lottie-player src="https://assets8.lottiefiles.com/packages/lf20_nKCnOy.json" background="transparent"
-                speed="1" style="width: 180px; height: 180px;" loop autoplay></lottie-player>
-            </center>
-          </p> -->
-          <p class="pt-2 animate__animated animate__flipInX animate__delay-2s"><a
-              class="btn btn-outline-success btn js-scroll px-4" href="#contact" role="button"> Fancy a cup of tea ?
-            </a></p>
-          <!-- <button class="btn-51">Click me</button> -->
-
-        </div>
-      </div>
-    </div>
-  </div>
-  <!--/ Intro Skew End /-->
-
-  <section id="about" class="about-mf sect-pt4 route">
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-12">
-          <div class="box-shadow-full">
-            <div class="row">
-              <div class="col-md-6">
-                <div class="row">
-                  <div class="col-sm-6 col-md-5">
-                    <div class="about-img">
-                      <!-- <img src="img/Rahul_Pic.jpg"
-                        class="img-fluid rounded b-shadow-a animate__animated animate__fadeInRightBig animate__delay-2s"
-                        alt="Rahul Picture"> -->
-                      <lottie-player src="https://lottie.host/af48bb79-2de6-4b95-a170-ad9674b605d7/DmzPWhzFw0.json"
-                        background="transparent" speed=".8" style="width: 300px; height: 300px;" loop autoplay>
-                      </lottie-player>
-                    </div>
-                  </div>
-                </div>
-                <div class="skill-mf animate__animated animate__fadeInLeftBig animate__delay-2s">
-                  <p class="title-s">About Me</p>
-                  <p>Howdy😊, This is Rahul!</p>
-                  <p class="leadd" style="text-align: justify">
-                    Meticulous Software Engineer with a demonstrated history of working in the computer software
-                    industry.
-                    Strong engineering professional with a Bachelor of Engineering - B.E. focused in Computer
-                    Engineering.
-                  </p>
-                  <br>
-                  <p class="leadd" style="text-align: justify">
-                    Skilled and hands on experience in Full stack web development with ReactJS, VueJS, NodeJS, Express
-                    JS, Java, Scrum(Agile Process
-                    Framework),
-                    Automated Testing, API Testing, Project management, and still enthusiastically grabbing onto
-                    any other frameworks, or principles which can be integrated and enhanced.
-                    Aspire to specialize in future technologies and looking forward to a challenging career 🚀.
-                  </p>
-
-                  <p class="title-s">Tech Stack</p>
-                  <code><img height="30" src="https://img.icons8.com/color/48/javascript--v1.png" alt="tech icon"></code>
-                  <code><img height="30" src="https://img.icons8.com/color/48/react-native.png" alt="tech icon"></code>
-                  <code><img height="30" src="https://img.icons8.com/color/48/nodejs.png" alt="tech icon"></code>
-                  <code><img height="30" src="https://img.icons8.com/color/48/html-5--v1.png" alt="tech icon"></code>
-                  <code><img height="30" src="https://img.icons8.com/color/48/css3.png" alt="tech icon"></code>
-                  <code><img height="30" src="https://img.icons8.com/color/452/bootstrap.png" alt="tech icon"></code>
-                  <code><img height="30" src="https://img.icons8.com/color/48/sass.png" alt="tech icon"></code>
-                  <code><img height="30" src="https://img.icons8.com/color/48/vue-js.png" alt="tech icon"></code>
-                  <code><img height="30" src="https://img.icons8.com/color/48/figma--v1.png" alt="tech icon"></code>
-                  <code><img height="30" src="https://img.icons8.com/color/48/express-js.png" alt="tech icon"></code>
-                  <code><img height="30" src="https://img.icons8.com/color/48/mysql-logo.png" alt="tech icon"></code>
-                  <code><img height="30" src="https://img.icons8.com/color/452/mongodb.png" alt="tech icon"></code>
-                  <code><img height="30" src="https://img.icons8.com/color/452/git.png" alt="tech icon"></code>
-                  <code><img height="30" src="https://img.icons8.com/color/48/command-line.png" alt="tech icon"></code>
-
-                  <!-- <span>MERN Stack Development</span> <span class="pull-right">85%</span>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" style="width: 85%;" aria-valuenow="85" aria-valuemin="0"
-                      aria-valuemax="100"></div>
-                  </div>
-                    <span>Java/Python Programming</span> <span class="pull-right">70%</span>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" style="width: 70%" aria-valuenow="70" aria-valuemin="0"
-                      aria-valuemax="100"></div>
-                  </div>
-                  <span>Android Development</span> <span class="pull-right">70%</span>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" style="width: 70%" aria-valuenow="70" aria-valuemin="0"
-                      aria-valuemax="100"></div>
-                  </div>
-                  <span>Internet of Things</span> <span class="pull-right">70%</span>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" style="width: 70%" aria-valuenow="70" aria-valuemin="0"
-                      aria-valuemax="100"></div>
-                  </div>
-                
-                  <span>Machine Learning</span> <span class="pull-right">50%</span>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0"
-                      aria-valuemax="100"></div>
-                  </div> -->
-
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="about-me pt-4 pt-md-0 animate__animated animate__fadeInRightBig animate__delay-1s">
-
-                  <div class="title-box-2">
-                    <h5 class="title-left">
-                      Career Profile
-                    </h5>
-                  </div>
-                  <div class="my_pic">
-                    <figure>
-                      <img src="\img\PP.jpeg" width="300" class="p-2" id="dev_pro" alt="Rahul" aria-label="Rahul" />
-                    </figure>
-                  </div>
-
-                </div>
-                <section style="background: ghostwhite;border-radius: 8px;border: 1px dashed #79d70f;">
-                  <div class="container py-3">
-                    <div class="main-timeline-2">
-                      <div class="timeline-2 right-2">
-                        <div class="card c-card animate__animated animate__fadeInRightBig animate__delay-2s">
-                          <div class="card-body p-3">
-                            <div>
-                              <div class="c-title">Software Development Engineer</div>
-                              <div class="leadd" style="color: cadetblue;">Reliance | Jio Platforms Limited</div>
-                            </div>
-                            <div>
-                              <img
-                                src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Reliance_Jio_Logo.svg/240px-Reliance_Jio_Logo.svg.png"
-                                alt="company logo" width="50px" height="50px"
-                                style="border-radius:50%;object-fit: contain" />
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="timeline-2 right-2">
-                        <div class="card c-card animate__animated animate__fadeInRightBig animate__delay-2s">
-                          <div class="card-body p-3">
-                            <div>
-                              <div class="c-title">Software Engineer</div>
-                              <div class="leadd" style="color: cadetblue;">Bank of America</div>
-                            </div>
-                            <div>
-                              <img
-                                src="data:image/png;base64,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"
-                                alt="company logo" width="50px" height="50px"
-                                style="border-radius:50%;object-fit: contain" />
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="timeline-2 right-2">
-                        <div class="card c-card animate__animated animate__fadeInRightBig animate__delay-2s">
-                          <div class="card-body p-3">
-                            <div>
-                              <div class="c-title">Associate Software Engineer</div>
-                              <div class="leadd" style="color: cadetblue;">Accenture</div>
-                            </div>
-                            <div>
-                              <img src="https://logos-world.net/wp-content/uploads/2020/07/Accenture-Logo.png"
-                                alt="company logo" width="50px" height="50px"
-                                style="border-radius:50%;object-fit: contain;" />
-                            </div>
-
-                            <!-- <div class="text-muted" style="font-size: 12px;"><i class="far fa-clock"
-                                                                            aria-hidden="true"></i>May'19 - Aug'21</div> -->
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </section>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <br>
-  <!--/ Section Services Star /-->
-  <section id="service" class="services-mf route">
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-12">
-          <div class="title-box text-center">
-            <h3 class="title-a">
-              Services
-            </h3>
-            <p class="subtitle-a">
-              Let’s work together on your next project.
-            </p>
-            <div class="line-mf"></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="row">
-
-        <!-- <div class="col-md-4">
-          <div class="service-box">
-            <div class="service-ico">
-              <span class="ico-circle"><i class="ion-monitor"></i></span>
-            </div>
-            <div class="service-content">
-              <h2 class="s-title"><strong>Web Development</strong></h2>
-              <p class="s-description text-center" style="color:black">
-                Looking out for a website to run for your business, you are in right place
-                to get your website done with latest technologies along with powerfull and
-                flexible user interface and user expirience.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="service-box">
-            <div class="service-ico">
-              <span class="ico-circle"><i class="fa fa-android" aria-hidden="true"></i></span>
-            </div>
-            <div class="service-content">
-              <h2 class="s-title"><strong>Android Development</strong></h2>
-              <p class="s-description text-center" style="color:black">
-               Interested in Android apps and want to own it under your name/business, reach out to me as i develop
-               some cool stuffs in Android with awesome user interfaces using Adobe Xd software.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="service-box">
-            <div class="service-ico">
-              <span class="ico-circle"><i class="fa fa-wifi" aria-hidden="true"></i></span>
-            </div>
-            <div class="service-content">
-              <h2 class="s-title"><strong>Internet of Things</strong></h2>
-              <p class="s-description text-center" style="color:black">
-                Expirience in working on projects under Private and Government sector.
-                Participated in All India level Hackathons and bagged those titles. So why waiting reach me out
-                for your IoT projects.
-              </p>
-            </div>
-          </div>
-        </div> -->
-
-        <div class="container">
-          <div class="row align-middle">
-            <div class="col-md-6 col-lg-4 column">
-              <div class="cardd gr-1">
-                <div class="txt">
-                  <h1><strong>Full Stack</br>
-                      Development</strong></h1>
-                  <p>
-                    Looking out for a website to run for your business, you are in right place
-                    to get your website done with latest technologies along with powerfull and
-                    flexible user interface and user expirience.
-                  </p>
-                </div>
-                <!-- <a href="#">more</a> -->
-                <code><img height="20" src="https://img.icons8.com/color/48/javascript--v1.png" alt="tech icon"></code>
-                <code><img height="20" src="https://img.icons8.com/color/48/react-native.png" alt="tech icon"></code>
-                <code><img height="20" src="https://img.icons8.com/color/48/nodejs.png" alt="tech icon"></code>
-                <code><img height="20" src="https://img.icons8.com/color/48/html-5--v1.png" alt="tech icon"></code>
-                <code><img height="20" src="https://img.icons8.com/color/48/css3.png" alt="tech icon"></code>
-                <code><img height="20" src="https://img.icons8.com/color/452/bootstrap.png" alt="tech icon"></code>
-                <code><img height="20" src="https://img.icons8.com/color/48/mysql-logo.png" alt="tech icon"></code>
-                <code><img height="20" src="https://img.icons8.com/color/452/mongodb.png" alt="tech icon"></code>
-                <code><img height="20" src="https://img.icons8.com/color/452/git.png" alt="tech icon"></code>
-                <code><img height="20" src="https://img.icons8.com/color/48/command-line.png" alt="tech icon"></code>
-                <div class="ico-card">
-                  <i class="fa fa-rebel"></i>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-6 col-lg-4 column">
-              <div class="cardd gr-2">
-                <div class="txt">
-                  <h1>Web Front-End </br>
-                    SOLUTIONS</h1>
-                  <p>Successful website does the below three thing,
-                    It attracts the right kinds of visitors.
-                    Guides them to the main services or product you offer.
-                    Collect Contact details for future ongoing relation.</p>
-                </div>
-                <code><img height="20" src="https://img.icons8.com/color/48/javascript--v1.png" alt="tech icon"></code>
-                <code><img height="20" src="https://img.icons8.com/color/48/react-native.png" alt="tech icon"></code>
-                <code><img height="20" src="https://img.icons8.com/color/48/html-5--v1.png" alt="tech icon"></code>
-                <code><img height="20" src="https://img.icons8.com/color/48/css3.png" alt="tech icon"></code>
-                <code><img height="20" src="https://img.icons8.com/color/452/bootstrap.png" alt="tech icon"></code>
-
-                <div class="ico-card">
-                  <i class="fa fa-codepen"></i>
-                </div>
-              </div>
-            </div>
-            <div class="col-md-6 col-lg-4 column">
-              <div class="cardd gr-3">
-                <div class="txt">
-                  <h1>UI / UX Design</br>
-                    SOLUTIONS</h1>
-                  <p>Wondering to start a digital business, then reach out for awesome cool designs, logos, banners and
-                    more. Ready to serve you the best possible design with ease in user expirience </p>
-
-                </div>
-                <code><img height="20" src="https://img.icons8.com/plasticine/452/figma.png" alt="tech icon"></code>
-                <code><img height="20" src="https://img.icons8.com/bubbles/452/canva.png" alt="tech icon"></code>
-                <code><img height="20" src="https://img.icons8.com/fluency/452/xd.png" alt="tech icon"></code>
-                <div class="ico-card">
-                  <i class="fa fa-empire"></i>
-                </div>
-              </div>
-            </div>
-
-          </div>
-
-        </div>
-      </div>
-  </section>
-
-  <br><br><br>
-  <!--/ Section Services End /-->
-
-  <div class="section-counter paralax-mf bg-image" style="background-image: url(img/counters-bg.jpg)">
-    <div class="overlay-mf"></div>
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-3 col-lg-3">
-          <div class="counter-box">
-            <div class="counter-ico">
-              <span class="ico-circle"><i class="ion-checkmark-round"></i></span>
-            </div>
-            <div class="counter-num">
-              <p class="counter">15</p>
-              <span class="counter-text">PROJECTS COMPLETED</span>
-            </div>
-          </div>
-        </div>
-        <div class="col-sm-3 col-lg-3">
-          <div class="counter-box pt-4 pt-md-0">
-            <div class="counter-ico">
-              <span class="ico-circle"><i class="ion-ios-calendar-outline"></i></span>
-            </div>
-            <div class="counter-num">
-              <p class="counter">
-                5</p>
-              <span class="counter-text">YEARS OF EXPERIENCE</span>
-            </div>
-          </div>
-        </div>
-        <div class="col-sm-3 col-lg-3">
-          <div class="counter-box pt-4 pt-md-0">
-            <div class="counter-ico">
-              <span class="ico-circle"><i class="ion-ios-people"></i></span>
-            </div>
-            <div class="counter-num">
-              <p class="counter">3</p>
-              <span class="counter-text">INTELLECTUAL PROPERTY RIGHTS</span>
-            </div>
-          </div>
-        </div>
-        <div class="col-sm-3 col-lg-3">
-          <div class="counter-box pt-4 pt-md-0">
-            <div class="counter-ico">
-              <span class="ico-circle"><i class="ion-ribbon-a"></i></span>
-            </div>
-            <div class="counter-num">
-              <p class="counter">5</p>
-              <span class="counter-text">AWARD WON</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+  <!-- Ambient AI Mesh Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="grid-overlay"></div>
   </div>
 
-  <br />
-  <br />
+  <!-- Floating Glass Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="brand" aria-label="Rahul Suresh Kumar — Home">
+        <img src="img/my_circle_logo.png" alt="Rahul Suresh Logo" class="brand-logo"
+          onerror="this.style.display='none'">
+        <img src="img/rahul-profile.jpeg" alt="" aria-hidden="true" class="brand-mobile-photo">
+        <span class="brand-text">
+          <span class="brand-full">Rahul Suresh Kumar</span>
+          <span class="brand-compact">
+            <strong>Rahul Suresh Kumar</strong>
+            <span>SDE III • Verizon</span>
+          </span>
+        </span>
+      </a>
 
-  <section id="accomplishments" class="services-mf route">
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-12">
-          <div class="title-box text-center">
-            <h5 class="title-a">
-              Accomplishments
-            </h5>
-            <p class="subtitle-a">
-              Few below are some of my challenges and Certification which are completed successfully.
-            </p>
-            <div class="line-mf"></div>
-          </div>
-        </div>
-      </div>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#impact" class="nav-link">Impact</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#accolades" class="nav-link">Accolades</a>
+        <a href="#media-archive" class="nav-link">Press &amp; Videos</a>
+        <a href="#projects" class="nav-link">Projects</a>
+      </nav>
 
-      <div class="row">
-
-        <div class="col-md-4">
-          <div class="service-box" style="background-image: url(img/.jpg)">
-            <div class="work-img">
-              <img src="img/hacker.jpg" alt="HackerRank" class="img-fluid">
-            </div>
-            <div class="service-content">
-              <!-- <h2 class="s-title">HackerRank</h2> -->
-              <br />
-              <p class="s-description text-center">
-                HackerRank is a place where programmers from all over the world come together to solve problems in a
-                wide range
-                of Computer Science domains. Completed Java, Javascript and Python with 5 stars completion.
-              </p>
-              <center>
-                <p class="pt-2"><a class="btn btn-outline-success btn js-scroll px-4"
-                    href="https://www.hackerrank.com/rahul_suresh307" role="button" aria-label="Hackerrank">My
-                    Profile</a></p>
-              </center>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="service-box">
-            <div class="work-img">
-              <img src="img/oracle.jpg" alt="Oracle logo" class="img-fluid">
-            </div>
-            <div class="service-content">
-              <br />
-              <br />
-              <p class="s-description text-center">
-                An Oracle Certified Professional, Java SE 6 Programmer has experience using the
-                Java programming language, understands the basic syntax and structure of the Java
-                and can create Java technology applications.
-              </p>
-              <center>
-                <p class="pt-2"><a class="btn btn-outline-danger btn js-scroll px-4"
-                    href="https://www.youracclaim.com/badges/59210d19-eab4-4979-8f21-e0ea318b2026/linked_in_profile"
-                    role="button" aria-label="Oracle">
-                    My Certification</a></p>
-              </center>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-4">
-          <div class="service-box">
-            <div class="work-img">
-              <img src="img/goo.jpg" alt="google logo" class="img-fluid">
-            </div>
-            <div class="service-content">
-              <br />
-              <br />
-              <p class="s-description text-center">
-                Mastering the basics of digital marketing with the course accredited by
-                Interactive Advertising Bureau Europe and The Open University.
-                At the end completed the course successfully with a certification.
-              </p>
-              <center>
-                <p class="pt-2"><a class="btn btn-outline-warning btn js-scroll px-4"
-                    href="https://drive.google.com/file/d/1h2hTY92P-LWa3zW6dS9kfQm_U15QYhv4/view" aria-label="Google"
-                    role="button">
-                    My Certification</a></p>
-              </center>
-            </div>
-          </div>
-        </div>
+      <div class="nav-actions">
+        <button class="cmd-trigger" id="openCmdBtn" aria-label="Open AI Command Palette">
+          <i data-lucide="sparkles" class="icon-xs"></i>
+          <span>Ask AI / Navigate</span>
+          <kbd>⌘K</kbd>
+        </button>
+        <a href="img/Rahul_Resume.pdf" download="Rahul_Suresh_Kumar_Resume.pdf"
+          class="btn btn-primary btn-sm resume-download" aria-label="Download resume" title="Download resume">
+          <span class="resume-label">Resume</span>
+          <span class="resume-icon" aria-hidden="true"><i data-lucide="file-down" class="icon-xs"></i></span>
+        </a>
       </div>
     </div>
-    </div>
+  </header>
 
-  </section>
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <!-- <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>Software Development Engineer III at Verizon</span>
+          </div> -->
 
-  <hr />
+          <h1 class="hero-title">
+            Engineering scalable <span class="gradient-text">UI systems</span> &amp; high-velocity web experiences.
+          </h1>
 
-  <!--/ Section Portfolio Star /-->
-  <section id="work" class="portfolio-mf sect-pt4 route">
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-12">
-          <div class="title-box text-center">
-            <h3 class="title-a">
-              Accolades
-            </h3>
-            <p class="subtitle-a">
-              Check out some of my Acheivements with my Team.
-            </p>
-            <div class="line-mf"></div>
-          </div>
-        </div>
-      </div>
-      <div class="row">
+          <p class="hero-subtitle">
+            I’m <strong>Rahul Suresh Kumar</strong>, a Senior Frontend Engineer with <strong>7+ years of
+              experience</strong>
+            delivering scalable design systems, modular micro-frontends,
+            performance-optimized interfaces, and AI-accelerated development practices.
+          </p>
 
-
-        <div class="col-md-4">
-          <div class="work-box">
-            <a href="img/sih19grp2.jpg" data-lightbox="gallery-mf" aria-label="SIH19">
-              <div class="work-img">
-                <img src="img/sih19banner.jpg" alt="SIH Banner" class="img-fluid">
-              </div>
-              <div class="work-content">
-                <div class="row">
-                  <div class="col-sm-8">
-                    <br />
-                    <h2 class="w-title">1st Place All India Level</h2>
-                    <div class="w-more">
-                      <span class="w-ctegory">Smart India Hackathon (SIH'19) </span> <br />
-                      <span class="w-date">Developed for <a href="https://www.marutisuzuki.com/corporate/technology"
-                          aria-label="Maruthi"><strong>Maruthi
-                            Suzuki</strong></a></span> <br />
-                      <i class="fa fa-calendar" aria-hidden="true"></i> <span class="w-date">03 Mar. 2019</span>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <div class="w-like">
-                      <span><i class="fa fa-trophy" aria-hidden="true"></i></span>
-                    </div>
-                  </div>
-                </div>
-              </div>
+          <div class="hero-cta-group">
+            <a href="#experience" class="btn btn-primary">
+              <span>Explore Experience</span>
+              <i data-lucide="arrow-right" class="icon-sm"></i>
             </a>
+            <button class="btn btn-secondary" id="copyEmailBtn" data-email="rahul.suresh307@gmail.com">
+              <i data-lucide="copy" class="icon-sm"></i>
+              <span id="copyEmailText">rahul.suresh307@gmail.com</span>
+            </button>
           </div>
-        </div>
 
-        <div class="col-md-4">
-          <div class="work-box">
-            <a href="img/yourstory.jpg" aria-label="Yourstory" data-lightbox="gallery-mf">
-              <div class="work-img">
-                <img src="img/ystory.png" alt="Yourstory banner" class="img-fluid">
-              </div>
-              <div class="work-content">
-                <div class="row">
-                  <div class="col-sm-8">
-                    <br />
-                    <h2 class="w-title">Best Innovator Team</h2>
-                    <div class="w-more">
-                      <span class="w-ctegory">Rajasthan Digifest Hackathon 5.0</span> <br />
-                      <span class="w-date">Recognized by <a href="https://yourstory.com/"
-                          aria-label="Yourstory"><strong>Yourstory.com</strong></a></span> <br />
-                      <i class="fa fa-calendar" aria-hidden="true"> </i><span class="w-date">18 Feb. 2019</span>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <div class="w-like">
-                      <span><i class="fa fa-star" aria-hidden="true"></i></span>
-                    </div>
-                  </div>
-                </div>
-              </div>
+          <div class="hero-socials">
+            <a href="https://in.linkedin.com/in/rahul-suresh30" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zm1.778 13.019H3.558V9h3.557v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
             </a>
-          </div>
-        </div>
-
-
-        <div class="col-md-4">
-          <div class="work-box">
-            <a href="img/sih18grp1.jpg" aria-label="SIH18" data-lightbox="gallery-mf">
-              <div class="work-img">
-                <img src="img/sih18banner.png" alt="SIH 18 banner" class="img-fluid">
-              </div>
-              <div class="work-content">
-                <div class="row">
-                  <div class="col-sm-8">
-                    <h2 class="w-title">1st Runners Up All India Level</h2>
-                    <div class="w-more">
-                      <span class="w-ctegory">Smart India Hackathon (SIH'18) </span> <br />
-                      <span class="w-date">Developed for <a href="https://www.csir.res.in/"
-                          aria-label="CSIR"><strong>Council of
-                            Scientific & Industrial Research</strong></a></span> <br />
-                      <i class="fa fa-calendar" aria-hidden="true"></i> <span class="w-date">02 Feb. 2018</span>
-                    </div>
-                  </div>
-                  <div class="col-sm-4">
-                    <div class="w-like">
-                      <span><i class="fa fa-trophy" aria-hidden="true"></i></span>
-                    </div>
-                  </div>
-                </div>
-              </div>
+            <a href="https://github.com/RahSur" target="_blank" rel="noopener" aria-label="GitHub">
+              <i class="fa fa-github" aria-hidden="true"></i>
             </a>
+            <a href="https://twitter.com/rah_Dong" target="_blank" rel="noopener" aria-label="X / Twitter">
+              <i class="fa fa-twitter" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.instagram.com/r_a_h._u_l/" target="_blank" rel="noopener" aria-label="Instagram">
+              <i class="fa fa-instagram" aria-hidden="true"></i>
+            </a>
+            <span class="divider"></span>
+            <span class="location-tag"><i data-lucide="map-pin" class="icon-xs"></i> Chennai, India</span>
           </div>
         </div>
 
+        <!-- Interactive Live Design System Card -->
+        <div class="hero-visual reveal" id="playground">
+          <div class="ds-card" id="dsDemoCard">
+            <div class="card-spotlight" id="cardSpotlight" aria-hidden="true"></div>
 
-
-      </div>
-    </div>
-  </section>
-  <br />
-  <br />
-  <!--/ Section Portfolio End /-->
-
-  <!--/ Section Testimonials Star /-->
-  <div class="testimonials paralax-mf bg-image" style="background-image: url(img/overlay-bg.jpg)">
-    <div class="overlay-mf">
-      <br />
-      <center>
-        <h2 style="color: #000;"><strong>Press and Media Hits</strong></h2>
-      </center>
-
-    </div>
-    <div class="container">
-      <div class="row">
-        <div class="col-md-12">
-          <div id="testimonial-mf" class="owl-carousel owl-theme">
-
-
-            <div class="testimonial-box">
-              <div class="author-test">
-                <img src="img/papercuts.jpg" alt="newspaper cuts" width="400" height="300">
-                <span class="author">NewsPaper Publications</span>
+            <div class="ds-card-header">
+              <div class="window-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
               </div>
+              <span class="mono-badge">CODE. LIFT. EVOLVE.</span>
+              <span class="live-status">
+                <span class="status-dot"></span> Let’s Build
+              </span>
             </div>
 
-
-            <div class="testimonial-box">
-              <div class="author-test">
-                <a href="https://www.youtube.com/watch?v=0uzm5m1Uq1U" aria-label="Youtube" target="_blank"><img
-                    src="img/modi.jpg" alt="Modiji pic" width="300" height="300"></a>
-                <span class="author">Live interaction with PM Narendra Modi after Smart India Hackathon 2019</span>
-              </div>
-            </div>
-
-
-            <div class="testimonial-box">
-              <div class="author-test">
-                <!-- <video src="img/sih.mp4" width="400" height="500" autoplay> -->
-                <video controls width="500" height="300">
-                  <source src="img/murasu.mp4" type="video/mp4">
-                </video>
-                <span class="author">Media Coverage : Murasu News</span>
-              </div>
-            </div>
-
-
-            <div class="testimonial-box">
-              <div class="author-test">
-                <!-- <video src="img/sih.mp4" width="400" height="500" autoplay> -->
-                <video controls width="500" height="300">
-                  <source src="img/cauvery.mp4" type="video/mp4">
-                </video>
-                <span class="author">Media Coverage : Cauvery News</span>
-              </div>
-            </div>
-
-            <div class="testimonial-box">
-              <div class="author-test">
-                <!-- <video src="img/sih.mp4" width="400" height="500" autoplay> -->
-                <video controls width="500" height="300">
-                  <source src="img/sih.mp4" type="video/mp4">
-                </video>
-                <span class="author">Smart India Hackathon 2018 Prototype</span>
-              </div>
-            </div>
-
-
-            <div class="testimonial-box">
-              <div class="author-test">
-                <video controls width="500" height="300">
-                  <source src="img/sunnews.mp4" type="video/mp4">
-                </video>
-                <span class="author">Media Coverage : Sun News</span>
-              </div>
-            </div>
-
-
-            <!-- <div class="content-test">
-                <p class="description lead">
-                  Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Lorem ipsum dolor sit amet,
-                  consectetur adipiscing elit.
-                </p>
-                <span class="comit"><i class="fa fa-quote-right"></i></span>
-              </div> -->
-
-
-
-
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!--/ Section Blog Star /-->
-  <section id="blog" class="blog-mf sect-pt4 route">
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-12">
-          <div class="title-box text-center">
-            <h3 class="title-a">
-              Project Works
-            </h3>
-            <p class="subtitle-a">
-              Check out below for some of my Project Works with my Team.
-            </p>
-            <div class="line-mf"></div>
-          </div>
-        </div>
-      </div>
-      <div class="row">
-
-
-        <div class="col-md-4">
-          <div class="card card-blog">
-            <div class="card-img">
-              <a><img src="img/stc.jpg" alt="STC project pic" class="img-fluid"></a>
-            </div>
-            <div class="card-body">
-              <div class="card-category-box">
-                <div class="card-category">
-                  <h6 class="category">Intelligent Transport System</h6>
+            <div class="ds-card-body">
+              <div class="ds-profile-row">
+                <div class="avatar-ring">
+                  <img src="img/rahul-profile.jpeg" alt="Rahul Suresh Kumar" class="ds-avatar"
+                    onerror="this.src='https://ui-avatars.com/api/?name=Rahul+Suresh&background=0ea5e9&color=fff'">
                 </div>
-              </div>
-              <h3 class="card-title"><a>Live Digital Traffic Management using Bay Detection and Prioritized Advanced
-                  Queuing System</a></h3>
-              <p class="card-description">
-
-              </p>
-            </div>
-            <div class="card-footer">
-              <div class="post-author">
-                <a href="https://github.com/RahSur">
-                  <img src="img/git.png" alt="Github" class="avatar rounded-circle">
-                  <span class="author">GitHub</span>
-                </a>
-              </div>
-              <div class="post-date">
-                <center><i class="fa fa-calendar" aria-hidden="true"></i> Apr 2019</center><i>Patent Pending</i>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="card card-blog">
-            <div class="card-img">
-              <a><img src="img/ebc.jpg" alt="Project pic" class="img-fluid"></a>
-            </div>
-            <div class="card-body">
-              <div class="card-category-box">
-                <div class="card-category">
-                  <h6 class="category">Android</h6>
-                </div>
-              </div>
-              <h3 class="card-title"><a>Advanced Entrepreneur Networking Succor Based on Profound Socio-Interaction
-                  In-App Platform</a></h3>
-              <p class="card-description">
-
-              </p>
-            </div>
-            <div class="card-footer">
-              <div class="post-author">
-                <a href="https://github.com/RahSur">
-                  <img src="img/git.png" alt="Github" class="avatar rounded-circle">
-                  <span class="author">GitHub</span>
-                </a>
-              </div>
-              <div class="post-date">
-                <center><i class="fa fa-calendar" aria-hidden="true"></i> Mar 2019</center>CopyRights<i
-                  class="fa fa-copyright" aria-hidden="true">2019</i>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="card card-blog">
-            <div class="card-img">
-              <a><img src="img/sih-18.jpg" alt="Project pic" class="img-fluid"></a>
-            </div>
-            <div class="card-body">
-              <div class="card-category-box">
-                <div class="card-category">
-                  <h6 class="category">Internet of Things</h6>
-                </div>
-              </div>
-              <h5 class="card-title"><a>Remote Access to Smart Energy Conservation and voice recognition feature for the
-                  visually challenged.</a></h5>
-              <p class="card-description">
-
-              </p>
-            </div>
-            <div class="card-footer">
-              <div class="post-author">
-                <a href="https://github.com/RahSur" aria-label="Github">
-                  <img src="img/git.png" alt="github" class="avatar rounded-circle">
-                  <span class="author">GitHub</span>
-                </a>
-              </div>
-              <div class="post-date">
-                <center><i class="fa fa-calendar" aria-hidden="true"></i> Mar 2018 </center>CopyRights<i
-                  class="fa fa-copyright" aria-hidden="true">2020</i>
-              </div>
-            </div>
-          </div>
-        </div>
-
-
-
-
-        <div class="col-md-4">
-          <div class="card card-blog">
-            <div class="card-img">
-              <a><img src="img/emergency.jpg" alt="Project pic" class="img-fluid"></a>
-            </div>
-            <div class="card-body">
-              <div class="card-category-box">
-                <div class="card-category">
-                  <h6 class="category">Android</h6>
-                </div>
-              </div>
-              <h3 class="card-title"><a>Quick Response (QR) based On-Spot Emergency Communication and Medical Assistance
-                </a></h3>
-              <p class="card-description">
-
-              </p>
-            </div>
-            <div class="card-footer">
-              <div class="post-author">
-                <a href="https://github.com/RahSur" aria-label="Github">
-                  <img src="img/git.png" alt="github" class="avatar rounded-circle">
-                  <span class="author">GitHub</span>
-                </a>
-              </div>
-              <div class="post-date">
-                <i class="fa fa-calendar" aria-hidden="true"></i> Jan 2019
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="card card-blog">
-            <div class="card-img">
-              <a><img src="img/mern.jpg" alt="Project pic" class="img-fluid"></a>
-            </div>
-            <div class="card-body">
-              <div class="card-category-box">
-                <div class="card-category">
-                  <h6 class="category">Web Technology</h6>
-                </div>
-              </div>
-              <h3 class="card-title"><a>MERN Stack Projects - Clone of Messenger, Google Keep, Shopping Cart, Tinder
-                  clone, Portfolio and Fun Games</a></h3>
-              <p class="card-description">
-
-              </p>
-            </div>
-            <div class="card-footer">
-              <div class="post-author">
-                <a href="https://github.com/RahSur" aria-label="Github">
-                  <img src="img/git.png" alt="github" class="avatar rounded-circle">
-                  <span class="author">GitHub</span>
-                </a>
-              </div>
-              <div class="post-date">
-                <i class="fa fa-calendar" aria-hidden="true"></i> Jul 2020
-              </div>
-            </div>
-          </div>
-        </div>
-
-
-
-
-
-        <div class="col-md-4">
-          <div class="card card-blog">
-            <div class="card-img">
-              <a><img src="img/nlp.jpg" alt="Project pic" class="img-fluid"></a>
-            </div>
-            <div class="card-body">
-              <div class="card-category-box">
-                <div class="card-category">
-                  <h6 class="category">Natural Language Processing</h6>
-                </div>
-              </div>
-              <h3 class="card-title"><a>Natural Language Processing Based Technological Innovation Scope Identification
-                  Employing Advanced Text Analysis</a></h3>
-              <p class="card-description">
-
-              </p>
-            </div>
-            <div class="card-footer">
-              <div class="post-author">
-                <a href="https://github.com/RahSur" aria-label="Github">
-                  <img src="img/git.png" alt="github" class="avatar rounded-circle">
-                  <span class="author">GitHub</span>
-                </a>
-              </div>
-              <div class="post-date">
-                <i class="fa fa-calendar" aria-hidden="true"></i> Feb 2018
-              </div>
-            </div>
-          </div>
-        </div>
-
-
-      </div>
-    </div>
-  </section>
-  <!--/ Section Blog End /-->
-
-  <!--/ Section Contact-Footer Star /-->
-  <section class="paralax-mf footer-paralax bg-image sect-mt4 route" style="background-image: url(img/overlay-bg.jpg)">
-    <!-- <div class="overlay-mf"></div> -->
-    <div class="container">
-      <div class="row">
-        <div class="col-sm-12">
-          <div class="contact-mf">
-            <div id="contact">
-              <div class="row">
-                <div class="col-md-6">
-                  <div class="title-box-2">
-                    <h6 class="title-left">
-                      Do Check out me in LinkedIn!
-                    </h6>
+                <div class="ds-identity">
+                  <div class="name-row">
+                    <h3 class="ds-name">Rahul Suresh Kumar</h3>
+                    <i data-lucide="badge-check" class="verified-icon" aria-label="Verified"></i>
                   </div>
-                  <center>
-                    <div class="badge-base LI-profile-badge" data-locale="en_US" data-size="large" data-theme="light"
-                      data-type="VERTICAL" data-vanity="rahul-suresh30" data-version="v1"><a
-                        class="badge-base__link LI-simple-link" aria-label="Linkedin"
-                        href="https://in.linkedin.com/in/rahul-suresh30?trk=profile-badge">LinkedIn Badge ✅</a></div>
-                  </center>
-
-
-
-                  <!-- <div>
-                      <form action="" method="post" role="form" class="contactForm">
-                      <div id="sendmessage">Your message has been sent. Thank you!</div>
-                      <div id="errormessage"></div>
-                      <div class="row">
-                        <div class="col-md-12 mb-3">
-                          <div class="form-group">
-                            <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" data-rule="minlen:4" data-msg="Please enter at least 4 chars" />
-                            <div class="validation"></div>
-                          </div>
-                        </div>
-                        <div class="col-md-12 mb-3">
-                          <div class="form-group">
-                            <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" data-rule="email" data-msg="Please enter a valid email" />
-                            <div class="validation"></div>
-                          </div>
-                        </div>
-                        <div class="col-md-12 mb-3">
-                            <div class="form-group">
-                              <input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" data-rule="minlen:4" data-msg="Please enter at least 8 chars of subject" />
-                              <div class="validation"></div>
-                            </div>
-                        </div>
-                        <div class="col-md-12 mb-3">
-                          <div class="form-group">
-                            <textarea class="form-control" name="message" rows="5" data-rule="required" data-msg="Please write something for us" placeholder="Message"></textarea>
-                            <div class="validation"></div>
-                          </div>
-                        </div>
-                        <div class="col-md-12">
-                          <button type="submit" class="button button-a button-big button-rouded">Send Message</button>
-                        </div>
-                      </div>
-                    </form>
-                  </div> -->
-
+                  <p class="ds-role">Software Development Engineer III</p>
+                  <span class="ds-tagline">Crafting fast, human-centric web experiences</span>
                 </div>
+              </div>
 
-
-                <div class="col-md-6">
-                  <div class="title-box-2 pt-4 pt-md-0">
-                    <h5 class="title-left">
-                      Don't hesitate to reach out.
-                    </h5>
-                  </div>
-                  <div class="more-info">
-                    <p class="lead"><strong>
-                        I am always excited to work on some cool projects, reach out to me and let's discuss over tea
-                        coz I prefer tea over coffee 😋.
-                      </strong>
-                    </p>
-                    <p class="lead">
-                      “It is only when we take chances, when our lives improve. The initial and the most difficult risk
-                      that we need to take is
-                      to become honest.”
-                    </p>
-                    <p class="lead">
-                      -Walter Anderson.
-                    </p>
-                    <ul class="list-ico">
-                      <li><span class="ion-ios-location"></span><strong> Chennai, Tamil Nadu, India</strong></li>
-                      <li><a href="mailto:rahul.suresh307@gmail.com" data-type:"mail"><span class="ion-email"></span>
-                          rahul.suresh307@gmail.com</a></li>
-                    </ul>
-                  </div>
-                  <div class="socials">
-                    <ul>
-                      <li><a href="https://github.com/RahSur" aria-label="Github"><span class="ico-circle"><i
-                              class="fa fa-github"></i></span></a></li>
-                      <li><a href="https://twitter.com/rah_Dong" aria-label="Twitter"><span class="ico-circle"><i
-                              class="ion-social-twitter"></i></span></a></li>
-                      <li><a href="https://www.instagram.com/r_a_h._u_l/" aria-label="Instagram"><span
-                            class="ico-circle"><i class="ion-social-instagram"></i></span></a></li>
-                      <li><a href="https://in.pinterest.com/rrchikku55/" aria-label="pinterest"><span
-                            class="ico-circle"><i class="ion-social-pinterest"></i></span></a></li>
-                      <li><a href="img/Rahul_resume.pdf" role="button" aria-label="Resume" target="_blank"
-                          download="Rahul's Resume"><span class="ico-circle"><i class="fa fa-download"></i></span></a>
-                      </li>
-                    </ul>
+              <div class="ds-controls">
+                <div class="control-group">
+                  <label>Accent Mood</label>
+                  <div class="swatch-group">
+                    <button class="swatch active" data-accent="#38bdf8" style="--swatch-color:#38bdf8"
+                      aria-label="Electric Cyan"></button>
+                    <button class="swatch" data-accent="#a855f7" style="--swatch-color:#a855f7"
+                      aria-label="Nebula Violet"></button>
+                    <button class="swatch" data-accent="#10b981" style="--swatch-color:#10b981"
+                      aria-label="Emerald Mint"></button>
+                    <button class="swatch" data-accent="#f59e0b" style="--swatch-color:#f59e0b"
+                      aria-label="Solar Amber"></button>
                   </div>
                 </div>
 
+                <div class="control-group">
+                  <label>Card Style</label>
+                  <div class="segmented-control" id="radiusControl">
+                    <button data-radius="8px" data-inner-radius="6px">Crisp</button>
+                    <button data-radius="20px" data-inner-radius="12px" class="active">Modern</button>
+                    <button data-radius="30px" data-inner-radius="18px">Soft</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ds-metrics-mini">
+                <div class="mini-stat">
+                  <span class="mini-val" data-count="35" data-prefix="~" data-suffix="%">~35%</span>
+                  <span class="mini-lbl">Faster UI Delivery</span>
+                </div>
+                <div class="mini-stat">
+                  <span class="mini-val" data-count="8" data-suffix="+ Teams">8+ Teams</span>
+                  <span class="mini-lbl">Product Squads</span>
+                </div>
+                <div class="mini-stat">
+                  <span class="mini-val" data-count="7" data-suffix="+ Years">7+ Years</span>
+                  <span class="mini-lbl">Tech Leadership</span>
+                </div>
               </div>
             </div>
           </div>
         </div>
       </div>
-    </div>
+    </section>
 
-
-
-    <footer>
-      <br />
-      <br />
+    <!-- Bento Grid: Quantified Impact & Stack -->
+    <section id="impact" class="section">
       <div class="container">
-        <div class="row">
-          <div class="col-sm-12">
-            <div class="copyright-box">
-              <p class="copyright" style="color:#000">A <strong><span style="color:#79d70f;font-size:20px">R</span
-                    style="color:#000">ahul <span style="color:#79d70f;font-size:20px">S</span
-                    style="color:#000">uresh</strong>
-                Portfolio.</p>
+        <div class="section-header reveal">
+          <span class="eyebrow">01 / ENGINEERING IMPACT</span>
+          <h2 class="section-title">Built for scale, speed, and developer velocity.</h2>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Stat 1 -->
+          <div class="bento-card stat-card reveal">
+            <div class="bento-icon"><i data-lucide="layers"></i></div>
+            <div class="stat-number" data-count="35" data-prefix="~" data-suffix="%">~35%</div>
+            <h3>UI Development Time Reduced</h3>
+            <p>Architected a React 19 design system at Verizon, adopted by 6+ product teams through standardized APIs
+              and Storybook documentation.</p>
+          </div>
+
+          <!-- Stat 2 -->
+          <div class="bento-card stat-card reveal">
+            <div class="bento-icon"><i data-lucide="zap"></i></div>
+            <div class="stat-number" data-count="100" data-suffix="+ hrs">100+ hrs</div>
+            <h3>Saved Monthly</h3>
+            <p>Built and published a Vue 3 component library with 40+ components in Storybook at Jio Platforms,
+              reducing duplicated UI work across squads.</p>
+          </div>
+
+          <!-- Stat 3 -->
+          <div class="bento-card stat-card reveal">
+            <div class="bento-icon"><i data-lucide="shield-check"></i></div>
+            <div class="stat-number" data-count="85" data-suffix="%">85%</div>
+            <h3>Automated Coverage</h3>
+            <p>Engineered Vitest, Jest &amp; RTL automation suites that cut regression release delays by ~45% across
+              enterprise teams.</p>
+          </div>
+
+          <!-- AI & Modern Stack Card (Wide) -->
+          <div class="bento-card bento-wide reveal">
+            <div class="card-top">
+              <span class="mono-badge">CORE ARCHITECTURE &amp; AI STACK</span>
+              <i data-lucide="cpu" class="accent-icon"></i>
+            </div>
+            <h3>Production Frontend &amp; AI-Augmented Engineering</h3>
+            <div class="pill-cloud">
+              <span class="tech-pill highlight">React 19</span>
+              <span class="tech-pill highlight">TypeScript</span>
+              <span class="tech-pill highlight">Next.js 14</span>
+              <span class="tech-pill highlight">Design Systems</span>
+              <span class="tech-pill">Micro-Frontends</span>
+              <span class="tech-pill">Vue.js 3</span>
+              <span class="tech-pill">Tailwind CSS</span>
+              <span class="tech-pill">Core Web Vitals</span>
+              <span class="tech-pill">WCAG 2.2 (a11y)</span>
+              <span class="tech-pill">Storybook</span>
+              <span class="tech-pill">Vite / Webpack</span>
+              <span class="tech-pill">Vitest / RTL</span>
+              <span class="tech-pill">Node.js</span>
+              <span class="tech-pill">Java / SQL</span>
+              <span class="tech-pill ai-pill">Claude Code</span>
+              <span class="tech-pill ai-pill">Cursor IDE</span>
+              <span class="tech-pill ai-pill">GitHub Copilot</span>
+            </div>
+          </div>
+
+          <!-- Certifications, Challenges & IP Card -->
+          <div class="bento-card reveal">
+            <div class="card-top">
+              <span class="mono-badge">CREDENTIALS, CHALLENGES &amp; IP</span>
+              <i data-lucide="award" class="accent-icon"></i>
+            </div>
+            <ul class="clean-list">
+              <li><strong>Google AI Professional</strong> — Google</li>
+              <li><strong>Frontend Developer</strong> — Meta</li>
+              <li><strong>Scrum Foundation Professional</strong> — CertiProf</li>
+              <li><strong>Google UX Design Specialization</strong> — Google</li>
+              <li><strong>Oracle Certified Professional</strong> — Java SE 6 (<a
+                  href="https://www.youracclaim.com/badges/59210d19-eab4-4979-8f21-e0ea318b2026/linked_in_profile"
+                  target="_blank" rel="noopener" class="inline-link">Badge ↗</a>)</li>
+              <li><strong>Digital Marketing</strong> — IAB Europe &amp; Open Univ. (<a
+                  href="https://drive.google.com/file/d/1h2hTY92P-LWa3zW6dS9kfQm_U15QYhv4/view" target="_blank"
+                  rel="noopener" class="inline-link">Cert ↗</a>)</li>
+              <li><strong>HackerRank 5★</strong> — Java, JavaScript &amp; Python (<a
+                  href="https://www.hackerrank.com/rahul_suresh307" target="_blank" rel="noopener"
+                  class="inline-link">Profile ↗</a>)</li>
+              <li><strong>Two Government of India copyrights</strong> — FinTech &amp; IoT</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="case-study" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">FEATURED CASE STUDY</span>
+          <h2 class="section-title">One shared system. Faster delivery across teams.</h2>
+        </div>
+
+        <div class="case-study-grid">
+          <article class="case-study-story bento-card reveal">
+            <span class="mono-badge">VERIZON · REACT 19</span>
+            <h3>Scaling consistent UI without repeating the work.</h3>
+            <p class="case-study-intro">Architected a shared design system to help product teams build interfaces with
+              consistent, reusable patterns.</p>
+
+            <dl class="case-study-facts">
+              <div>
+                <dt>Challenge</dt>
+                <dd>Reduce repeated UI development across product teams.</dd>
+              </div>
+              <div>
+                <dt>Approach</dt>
+                <dd>Standardized component APIs and documented the system in Storybook.</dd>
+              </div>
+              <div>
+                <dt>Outcome</dt>
+                <dd>Adopted by 6+ teams, reducing per-team UI development time by ~35%.</dd>
+              </div>
+            </dl>
+          </article>
+
+          <div class="case-study-visual reveal" role="img"
+            aria-label="Product teams use a shared React 19 design system, supported by standardized component APIs and Storybook documentation.">
+            <div class="case-study-visual-header">
+              <span class="mono-badge">SHARED UI DELIVERY</span>
+              <span class="case-study-status"><span></span> Adopted across teams</span>
+            </div>
+
+            <div class="case-study-flow" aria-hidden="true">
+              <div class="case-study-node">
+                <i data-lucide="users"></i>
+                <strong>Product teams</strong>
+                <span>6+ teams</span>
+              </div>
+              <span class="case-study-connector"></span>
+              <div class="case-study-node case-study-node-primary">
+                <i data-lucide="layers-3"></i>
+                <strong>React 19</strong>
+                <span>Shared design system</span>
+              </div>
+              <span class="case-study-connector"></span>
+              <div class="case-study-node">
+                <i data-lucide="book-open-check"></i>
+                <strong>Reusable UI</strong>
+                <span>APIs + Storybook</span>
+              </div>
+            </div>
+
+            <div class="case-study-result">
+              <span class="case-study-result-value">~35%</span>
+              <span><strong>less UI development time</strong><br>per product team</span>
+              <i data-lucide="trending-down" aria-hidden="true"></i>
             </div>
           </div>
         </div>
       </div>
-    </footer>
-  </section>
-  <!--/ Section Contact-footer End /-->
+    </section>
 
-  <a href="#" class="back-to-top"><i class="fa fa-arrow-up" aria-hidden="true"></i></a>
-  <div id="preloader"></div>
+    <!-- Career Experience Section -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">02 / CAREER TRAJECTORY</span>
+          <h2 class="section-title">7+ Years of Enterprise Frontend Experience</h2>
+        </div>
 
-  <!-- JavaScript Libraries -->
-  <script src="lib/jquery/jquery.min.js"></script>
-  <script src="lib/jquery/jquery-migrate.min.js"></script>
-  <script src="lib/popper/popper.min.js"></script>
-  <script src="lib/bootstrap/js/bootstrap.min.js"></script>
-  <script src="lib/easing/easing.min.js"></script>
-  <script src="lib/counterup/jquery.waypoints.min.js"></script>
-  <script src="lib/counterup/jquery.counterup.js"></script>
-  <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-  <script src="lib/lightbox/js/lightbox.min.js"></script>
-  <script src="lib/typed/typed.min.js"></script>
+        <div class="timeline">
+          <!-- Verizon -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker current"></div>
+            <div class="timeline-card">
+              <div class="exp-header">
+                <div>
+                  <span class="exp-date">May 2025 — Present</span>
+                  <h3 class="exp-role">Software Development Engineer III</h3>
+                  <p class="exp-company">
+                    <span>Verizon • Chennai, India</span>
+                  </p>
+                </div>
+                <div class="exp-header-aside">
+                  <span class="award-tag"><i data-lucide="trophy" class="icon-xs"></i> Verizon Spotlight Award</span>
+                  <img class="company-logo" src="img/Verizon-transparent.png" alt="Verizon logo" loading="lazy"
+                    decoding="async">
+                </div>
+              </div>
+              <ul class="exp-bullets">
+                <li>Architected a <strong>React 19 design system</strong> adopted by 6+ product teams, cutting per-team
+                  UI development time by ~35% via standardized APIs and Storybook documentation.</li>
+                <li>Engineered high-performance React solutions with conversion optimization strategies that improved
+                  user engagement and system-level performance metrics.</li>
+                <li>Aligned frontend technical execution with Verizon's digital roadmap, using organizational context
+                  and business strategy to prioritize platform work.</li>
+                <li>Harmonized UI requirements across platforms, applying systems thinking to resolve complex
+                  architectural constraints and maintain cross-platform consistency.</li>
+              </ul>
+            </div>
+          </article>
 
-  <!-- Contact Form JavaScript File -->
-  <script src="contactform/contactform.js"></script>
+          <!-- Reliance Jio -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="exp-header">
+                <div>
+                  <span class="exp-date">Jan 2023 — May 2025</span>
+                  <h3 class="exp-role">Software Development Engineer II</h3>
+                  <p class="exp-company">
+                    <span>Reliance | Jio Platforms Limited</span>
+                  </p>
+                </div>
+                <div class="exp-header-aside">
+                  <span class="mono-badge">Vue 3 • TypeScript • Vite</span>
+                  <img class="company-logo company-logo-jio" src="img/JIO-transparent.png" alt="Jio logo" loading="lazy"
+                    decoding="async">
+                </div>
+              </div>
+              <ul class="exp-bullets">
+                <li>Migrated legacy PHP monoliths to <strong>TypeScript + Vue.js SPAs</strong> using Vite, reducing
+                  Time-to-Interactive (TTI) by 35% and doubling onboarding speed across 12-person squads.</li>
+                <li>Built and published a <strong>40+ component Storybook library</strong> enforcing WCAG 2.2
+                  accessibility standards, saving ~100 hours/month of duplicated UI work.</li>
+                <li>Optimized e-commerce UI performance through advanced testing protocols, Core Web Vitals tuning,
+                  and seamless multi-platform usability improvements.</li>
+                <li>Mentored junior frontend engineers through weekly code reviews and pairing sessions, while
+                  championing Agile ceremonies across three cross-functional squads.</li>
+              </ul>
+            </div>
+          </article>
 
-  <!-- Template Main Javascript File -->
-  <script src="js/main.js"></script>
+          <!-- Bank of America -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="exp-header">
+                <div>
+                  <span class="exp-date">Aug 2021 — Jan 2023</span>
+                  <h3 class="exp-role">Software Engineer</h3>
+                  <p class="exp-company">
+                    <span>Bank of America | BA Continuum India</span>
+                  </p>
+                </div>
+                <div class="exp-header-aside">
+                  <span class="award-tag"><i data-lucide="award" class="icon-xs"></i> Global Recognition Silver
+                    Award</span>
+                  <img class="company-logo" src="img/BOA-transparent.png" alt="Bank of America logo" loading="lazy"
+                    decoding="async">
+                </div>
+              </div>
+              <ul class="exp-bullets">
+                <li>Engineered high-traffic consumer banking features across debit, credit, and lending modules with
+                  zero production incidents.</li>
+                <li>Architected the React.js UI for an e-commerce rewards redemption portal and integrated custom API
+                  workflows for accurate, real-time data.</li>
+                <li>Optimized API orchestration and data-handling patterns to strengthen reliability across complex
+                  transaction flows in secure financial environments.</li>
+                <li>Selected for the <strong>Emerging Technology Accelerator</strong> as a high-potential engineering
+                  leader and program ambassador.</li>
+              </ul>
+            </div>
+          </article>
 
-  <script src="https://platform.linkedin.com/badges/js/profile.js" async defer type="text/javascript"></script>
+          <!-- Accenture -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card">
+              <div class="exp-header">
+                <div>
+                  <span class="exp-date">May 2019 — Aug 2021</span>
+                  <h3 class="exp-role">Application Development Analyst</h3>
+                  <p class="exp-company">
+                    <span>Accenture</span>
+                  </p>
+                </div>
+                <div class="exp-header-aside">
+                  <span class="award-tag"><i data-lucide="star" class="icon-xs"></i> On the Spot Award</span>
+                  <img class="company-logo" src="img/accenture-transparent.png" alt="Accenture logo" loading="lazy"
+                    decoding="async">
+                </div>
+              </div>
+              <ul class="exp-bullets">
+                <li>Engineered feature-rich React.js platforms, including ML-driven recommendation engines and gamified
+                  modules that improved user engagement.</li>
+                <li>Led end-to-end MERN development, owning the full SDLC from architecture and implementation through
+                  production deployment.</li>
+                <li>Implemented Jest + React Testing Library automation suites achieving <strong>85% code
+                    coverage</strong> and reducing regression delays by ~45%.</li>
+                <li>Drove engineering culture by leading innovation campaigns and hackathons to solve complex internal
+                  challenges.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <!-- National Hackathons & Accolades -->
+    <section id="accolades" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">03 / NATIONAL HACKATHONS &amp; ACCOLADES</span>
+          <h2 class="section-title">Award-Winning Innovation</h2>
+        </div>
 
+        <div class="bento-grid">
+          <div class="bento-card media-card reveal">
+            <div class="media-thumb">
+              <img src="img/sih19banner.jpg" alt="Smart India Hackathon 2019 Winner"
+                onerror="this.parentElement.style.display='none'">
+            </div>
+            <span class="mono-badge">1ST PLACE • ALL INDIA • 03 MAR 2019</span>
+            <h3>Smart India Hackathon (SIH’19)</h3>
+            <p>Built an IoT dashboard for <a href="https://www.marutisuzuki.com/corporate/technology" target="_blank"
+                rel="noopener" class="inline-link"><strong>Maruti Suzuki</strong></a> that supports energy conservation
+              and real-time visualization. The project was selected from entries nationwide.</p>
+          </div>
+
+          <div class="bento-card media-card reveal">
+            <div class="media-thumb">
+              <img src="img/ystory.png" alt="Rajasthan Digifest Hackathon 5.0 Best Innovator Team"
+                onerror="this.parentElement.style.display='none'">
+            </div>
+            <span class="mono-badge">BEST INNOVATOR TEAM • 18 FEB 2019</span>
+            <h3>Rajasthan Digifest Hackathon 5.0</h3>
+            <p>Our team was recognized by <a href="https://yourstory.com/" target="_blank" rel="noopener"
+                class="inline-link"><strong>YourStory.com</strong></a> for building innovative solutions at the
+              hackathon.</p>
+          </div>
+
+          <div class="bento-card media-card reveal">
+            <div class="media-thumb">
+              <img src="img/sih18banner.png" alt="Smart India Hackathon 2018 runner-up team"
+                onerror="this.parentElement.style.display='none'">
+            </div>
+            <span class="mono-badge">1ST RUNNER-UP • ALL INDIA • 02 FEB 2018</span>
+            <h3>Smart India Hackathon (SIH’18)</h3>
+            <p>Built a smart energy-conservation and voice-assisted solution for the <a href="https://www.csir.res.in/"
+                target="_blank" rel="noopener" class="inline-link"><strong>Council of
+                  Scientific and Industrial Research (CSIR)</strong></a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Press, Newspaper Clips & Video Coverage -->
+    <section id="media-archive" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">04 / PRESS, BROADCAST &amp; PROTOTYPE ARCHIVE</span>
+          <h2 class="section-title">Media Hits &amp; Demo Reels</h2>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-card media-card reveal">
+            <div class="media-thumb">
+              <img src="img/modi.jpg" alt="Live interaction with PM Narendra Modi"
+                onerror="this.parentElement.style.display='none'">
+            </div>
+            <span class="mono-badge">NATIONAL BROADCAST</span>
+            <h3>Interaction with PM Narendra Modi</h3>
+            <p>Live interaction following Smart India Hackathon 2019. <a
+                href="https://www.youtube.com/watch?v=0uzm5m1Uq1U" target="_blank" rel="noopener"
+                class="inline-link">Watch on YouTube ↗</a></p>
+          </div>
+
+          <div class="bento-card media-card reveal">
+            <div class="media-thumb">
+              <img src="img/papercuts.jpg" alt="Newspaper publications and press clippings"
+                onerror="this.parentElement.style.display='none'">
+            </div>
+            <span class="mono-badge">PRINT MEDIA</span>
+            <h3>Newspaper Publications</h3>
+            <p>Featured in regional and national newspapers for hackathon victories and student engineering
+              innovation.</p>
+          </div>
+
+          <div class="bento-card media-card reveal">
+            <div class="media-thumb">
+              <video controls preload="metadata" playsinline>
+                <source src="img/sih.mp4" type="video/mp4">
+              </video>
+            </div>
+            <span class="mono-badge">PROTOTYPE DEMO</span>
+            <h3>Smart India Hackathon 2018 Prototype</h3>
+            <p>A walkthrough of the hardware and software prototype, showcasing energy-conservation and accessibility
+              features.</p>
+          </div>
+
+          <div class="bento-card media-card reveal">
+            <div class="media-thumb">
+              <video controls preload="metadata" playsinline>
+                <source src="img/sunnews.mp4" type="video/mp4">
+              </video>
+            </div>
+            <span class="mono-badge">TV COVERAGE</span>
+            <h3>Media Coverage: Sun News</h3>
+            <p>Television news coverage highlighting our team's national hackathon achievement.</p>
+          </div>
+
+          <div class="bento-card media-card reveal">
+            <div class="media-thumb">
+              <video controls preload="metadata" playsinline>
+                <source src="img/murasu.mp4" type="video/mp4">
+              </video>
+            </div>
+            <span class="mono-badge">TV COVERAGE</span>
+            <h3>Media Coverage: Murasu News</h3>
+            <p>Broadcast segment featuring project demos and team recognition.</p>
+          </div>
+
+          <div class="bento-card media-card reveal">
+            <div class="media-thumb">
+              <video controls preload="metadata" playsinline>
+                <source src="img/cauvery.mp4" type="video/mp4">
+              </video>
+            </div>
+            <span class="mono-badge">TV COVERAGE</span>
+            <h3>Media Coverage: Cauvery News</h3>
+            <p>Regional television coverage documenting our hackathon milestone and innovation story.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Projects, Copyrights & Builds -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">05 / PATENTS, COPYRIGHTS &amp; BUILDS</span>
+          <h2 class="section-title">Selected Engineering Works</h2>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-card media-card project-card reveal">
+            <div class="media-thumb">
+              <img src="img/sih-18.jpg" alt="Smart Domestic Energy Management project"
+                onerror="this.parentElement.style.display='none'">
+            </div>
+            <div class="card-top">
+              <span class="mono-badge">COPYRIGHT 2020 • MAR 2018</span>
+              <a href="https://github.com/RahSur" target="_blank" rel="noopener" aria-label="GitHub"><i
+                  data-lucide="arrow-up-right"></i></a>
+            </div>
+            <h3>Smart Domestic Energy Management</h3>
+            <p>Remote access to smart energy-conservation and voice-recognition features designed for people with
+              visual impairments.</p>
+            <div class="card-tags">
+              <span>IoT</span><span>Voice a11y</span><span>IP Registered</span>
+            </div>
+          </div>
+
+          <div class="bento-card media-card project-card reveal">
+            <div class="media-thumb">
+              <img src="img/ebc.jpg" alt="Fund Me entrepreneur networking platform"
+                onerror="this.parentElement.style.display='none'">
+            </div>
+            <div class="card-top">
+              <span class="mono-badge">COPYRIGHT 2019 • MAR 2019</span>
+              <a href="https://github.com/RahSur" target="_blank" rel="noopener" aria-label="GitHub"><i
+                  data-lucide="arrow-up-right"></i></a>
+            </div>
+            <h3>Fund Me — Entrepreneur Networking</h3>
+            <p>An entrepreneur-networking platform designed to help users connect and collaborate.</p>
+            <div class="card-tags">
+              <span>FinTech</span><span>Android</span><span>IP Registered</span>
+            </div>
+          </div>
+
+          <div class="bento-card media-card project-card reveal">
+            <div class="media-thumb">
+              <img src="img/stc.jpg" alt="Live Digital Traffic Management project"
+                onerror="this.parentElement.style.display='none'">
+            </div>
+            <div class="card-top">
+              <span class="mono-badge">PATENT PENDING • APR 2019</span>
+              <a href="https://github.com/RahSur" target="_blank" rel="noopener" aria-label="GitHub"><i
+                  data-lucide="arrow-up-right"></i></a>
+            </div>
+            <h3>Live Digital Traffic Management</h3>
+            <p>An intelligent transport system that uses bay detection and priority queuing to manage real-time traffic
+              flow.</p>
+            <div class="card-tags">
+              <span>ITS</span><span>Queuing</span><span>Patent Pending</span>
+            </div>
+          </div>
+
+          <div class="bento-card media-card project-card reveal">
+            <div class="media-thumb">
+              <img src="img/emergency.jpg" alt="QR Emergency Communication project"
+                onerror="this.parentElement.style.display='none'">
+            </div>
+            <div class="card-top">
+              <span class="mono-badge">ANDROID • JAN 2019</span>
+              <a href="https://github.com/RahSur" target="_blank" rel="noopener" aria-label="GitHub"><i
+                  data-lucide="arrow-up-right"></i></a>
+            </div>
+            <h3>QR On-Spot Emergency Assistance</h3>
+            <p>A QR-code-based emergency communication workflow designed to connect users with rapid medical
+              assistance.</p>
+            <div class="card-tags">
+              <span>Android</span><span>QR Workflow</span><span>Emergency UI</span>
+            </div>
+          </div>
+
+          <div class="bento-card media-card project-card reveal">
+            <div class="media-thumb">
+              <img src="img/mern.jpg" alt="MERN Stack Projects suite" onerror="this.parentElement.style.display='none'">
+            </div>
+            <div class="card-top">
+              <span class="mono-badge">MERN STACK • JUL 2020</span>
+              <a href="https://github.com/RahSur" target="_blank" rel="noopener" aria-label="GitHub"><i
+                  data-lucide="arrow-up-right"></i></a>
+            </div>
+            <h3>MERN Stack Apps Suite</h3>
+            <p>Full-stack projects, including a Messenger clone, a Google Keep clone, a shopping cart, a Tinder clone, a
+              portfolio, and browser games.</p>
+            <div class="card-tags">
+              <span>MongoDB</span><span>Express</span><span>React / Node</span>
+            </div>
+          </div>
+
+          <div class="bento-card media-card project-card reveal">
+            <div class="media-thumb">
+              <img src="img/nlp.jpg" alt="NLP Innovation Scope Identification project"
+                onerror="this.parentElement.style.display='none'">
+            </div>
+            <div class="card-top">
+              <span class="mono-badge">NLP &amp; TEXT ANALYTICS • FEB 2018</span>
+              <a href="https://github.com/RahSur" target="_blank" rel="noopener" aria-label="GitHub"><i
+                  data-lucide="arrow-up-right"></i></a>
+            </div>
+            <h3>NLP Innovation Scope Identification</h3>
+            <p>A natural language processing system that uses text analysis to identify emerging technology and
+              innovation opportunities.</p>
+            <div class="card-tags">
+              <span>NLP</span><span>Text Analysis</span><span>Research</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-content">
+            <span class="eyebrow">LET'S CONNECT</span>
+            <h2>Building an AI-first web experience, a flagship product, or something ambitious?</h2>
+            <p>I’m always happy to discuss frontend craft, product engineering, and modern tools over a cup of tea.</p>
+            <div class="hero-cta-group">
+              <a href="mailto:rahul.suresh307@gmail.com" class="btn btn-primary">
+                <i data-lucide="mail" class="icon-sm"></i>
+                <span>Start a Conversation</span>
+              </a>
+              <a href="https://in.linkedin.com/in/rahul-suresh30" target="_blank" rel="noopener"
+                class="btn btn-secondary">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zm1.778 13.019H3.558V9h3.557v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                </svg>
+                <span>Connect on LinkedIn</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 <strong>Rahul Suresh Kumar</strong> • Coded with ❤️ and fueled by chai ☕. No bugs were harmed 🐞✨.</p>
+      <a href="#home" class="back-top" aria-label="Back to top"><i data-lucide="arrow-up" class="icon-sm"></i></a>
+    </div>
+  </footer>
+
+  <!-- Interactive AI Command Palette Modal (Cmd + K) -->
+  <div class="cmd-backdrop" id="cmdModal" aria-hidden="true">
+    <div class="cmd-dialog" role="dialog" aria-modal="true" aria-label="AI Portfolio Assistant">
+      <div class="cmd-header">
+        <i data-lucide="sparkles" class="accent-icon"></i>
+        <input type="text" id="cmdInput"
+          placeholder="Ask about Rahul's React 19 architecture or Verizon impact, or jump to a section..."
+          autocomplete="off">
+        <button id="closeCmdBtn" class="esc-btn">ESC</button>
+      </div>
+
+      <div class="cmd-ai-response" id="cmdAiResponse">
+        <div class="ai-label"><i data-lucide="bot" class="icon-xs"></i> AI Portfolio Brief</div>
+        <p id="aiAnswerText">Select a prompt below or type a keyword (e.g., <em>"design system"</em>,
+          <em>"Verizon"</em>, <em>"AI tools"</em>) to inspect Rahul's engineering profile.
+        </p>
+      </div>
+
+      <div class="cmd-list" id="cmdList">
+        <button class="cmd-item"
+          data-answer="At Verizon (SDE III), Rahul architected a React 19 design system consumed by 6+ product teams—standardizing component APIs and Storybook docs to reduce per-team UI development time by ~35%.">
+          <i data-lucide="cpu"></i>
+          <span>Summarize Verizon SDE III &amp; React 19 Design System impact</span>
+        </button>
+        <button class="cmd-item"
+          data-answer="Rahul holds the Google AI Professional certification and integrates Claude Code, Cursor IDE, and GitHub Copilot into design system generation, automated testing, and frontend developer enablement.">
+          <i data-lucide="sparkles"></i>
+          <span>How does Rahul leverage AI in frontend engineering?</span>
+        </button>
+        <button class="cmd-item"
+          data-answer="At Reliance Jio Platforms, Rahul migrated legacy PHP monoliths to TypeScript + Vue 3 SPAs (cutting TTI by 35%) and built a 40+ component WCAG 2.2 library that saved ~100 engineering hours/month.">
+          <i data-lucide="layers"></i>
+          <span>View Jio Platforms &amp; Bank of America architecture highlights</span>
+        </button>
+        <button class="cmd-item"
+          data-answer="Won first place at Smart India Hackathon 2019 (Maruti Suzuki), earned Best Innovator Team at Rajasthan Digifest 5.0 (YourStory), and finished as first runner-up at SIH 2018 (CSIR). Rahul also holds two Government of India copyrights and has an ITS patent pending.">
+          <i data-lucide="trophy"></i>
+          <span>View Hackathons, Press, Copyrights &amp; Patents</span>
+        </button>
+        <button class="cmd-item" data-action="copy">
+          <i data-lucide="copy"></i>
+          <span>Copy email address (rahul.suresh307@gmail.com)</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+
+    // 1. Interactive Spotlight Card (Theme, Radius & 3D Tilt)
+    const root = document.documentElement;
+    const dsCard = document.getElementById('dsDemoCard');
+    const cardSpotlight = document.getElementById('cardSpotlight');
+
+    document.querySelectorAll('.swatch').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.swatch').forEach(s => s.classList.remove('active'));
+        btn.classList.add('active');
+        root.style.setProperty('--accent', btn.dataset.accent);
+      });
+    });
+
+    document.querySelectorAll('#radiusControl button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#radiusControl button').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        dsCard.style.setProperty('--card-radius', btn.dataset.radius);
+        dsCard.style.setProperty('--inner-radius', btn.dataset.innerRadius);
+      });
+    });
+
+    if (dsCard && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      dsCard.addEventListener('mousemove', (e) => {
+        const rect = dsCard.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const rotateX = ((y / rect.height) - 0.5) * -7;
+        const rotateY = ((x / rect.width) - 0.5) * 7;
+
+        dsCard.style.setProperty('--mouse-x', `${x}px`);
+        dsCard.style.setProperty('--mouse-y', `${y}px`);
+        dsCard.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+      });
+
+      dsCard.addEventListener('mouseleave', () => {
+        dsCard.style.transform = 'rotateX(0deg) rotateY(0deg)';
+      });
+    }
+
+    // 2. Copy Email with Instant Feedback
+    const copyEmailBtn = document.getElementById('copyEmailBtn');
+    const copyEmailText = document.getElementById('copyEmailText');
+    copyEmailBtn?.addEventListener('click', () => {
+      navigator.clipboard.writeText('rahul.suresh307@gmail.com');
+      copyEmailText.textContent = 'Copied to clipboard!';
+      setTimeout(() => copyEmailText.textContent = 'rahul.suresh307@gmail.com', 2200);
+    });
+
+    // 3. AI Command Palette (Cmd+K / Ctrl+K)
+    const cmdModal = document.getElementById('cmdModal');
+    const cmdInput = document.getElementById('cmdInput');
+    const aiAnswerText = document.getElementById('aiAnswerText');
+
+    function toggleCmd(open) {
+      cmdModal.classList.toggle('open', open);
+      cmdModal.setAttribute('aria-hidden', !open);
+      if (open) setTimeout(() => cmdInput.focus(), 50);
+    }
+
+    document.getElementById('openCmdBtn').addEventListener('click', () => toggleCmd(true));
+    document.getElementById('closeCmdBtn').addEventListener('click', () => toggleCmd(false));
+    cmdModal.addEventListener('click', (e) => { if (e.target === cmdModal) toggleCmd(false); });
+
+    document.addEventListener('keydown', (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        toggleCmd(!cmdModal.classList.contains('open'));
+      } else if (e.key === 'Escape') {
+        toggleCmd(false);
+      }
+    });
+
+    document.querySelectorAll('.cmd-item').forEach(item => {
+      item.addEventListener('click', () => {
+        if (item.dataset.action === 'copy') {
+          navigator.clipboard.writeText('rahul.suresh307@gmail.com');
+          aiAnswerText.textContent = '✓ Copied rahul.suresh307@gmail.com to your clipboard.';
+        } else if (item.dataset.answer) {
+          aiAnswerText.textContent = item.dataset.answer;
+        }
+      });
+    });
+
+    cmdInput.addEventListener('input', (e) => {
+      const q = e.target.value.toLowerCase();
+      if (q.includes('verizon') || q.includes('design')) {
+        aiAnswerText.textContent = 'At Verizon, Rahul architected a React 19 design system used by 6+ teams, reducing UI build time by ~35% and advancing AI readiness and developer enablement.';
+      } else if (q.includes('ai') || q.includes('claude') || q.includes('cursor')) {
+        aiAnswerText.textContent = 'Certified Google AI Professional; uses Claude Code, Cursor IDE, and GitHub Copilot to accelerate component architecture, Storybook docs, and automated testing.';
+      } else if (q.includes('sih') || q.includes('hackathon') || q.includes('modi') || q.includes('press')) {
+        aiAnswerText.textContent = 'Won SIH 2019 (Maruti Suzuki), earned Best Innovator Team at Digifest 5.0 (YourStory), and finished as runner-up at SIH 2018 (CSIR). Rahul was also featured on television and in print, including coverage of the PM Modi interaction.';
+      } else if (q.includes('contact') || q.includes('hire') || q.includes('email')) {
+        aiAnswerText.textContent = 'Reach Rahul by email at rahul.suresh307@gmail.com or by phone at +91 9940657205 (Chennai, India).';
+      }
+    });
+
+    // 4. Smooth Scroll Reveal Observer
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // 5. Scroll progress and active section navigation
+    const scrollProgress = document.getElementById('scrollProgress');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    function updateScrollMotion() {
+      const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = maxScroll > 0 ? window.scrollY / maxScroll : 0;
+      scrollProgress.style.transform = `scaleX(${progress})`;
+    }
+
+    window.addEventListener('scroll', updateScrollMotion, { passive: true });
+    updateScrollMotion();
+
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`);
+          });
+        }
+      });
+    }, { rootMargin: '-35% 0px -55%', threshold: 0 });
+
+    document.querySelectorAll('main section[id]').forEach(section => sectionObserver.observe(section));
+
+    // 6. Animated metrics
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function animateCount(element) {
+      const target = Number(element.dataset.count);
+      const prefix = element.dataset.prefix || '';
+      const suffix = element.dataset.suffix || '';
+
+      if (reducedMotion) {
+        element.textContent = `${prefix}${target}${suffix}`;
+        return;
+      }
+
+      const duration = 900;
+      const start = performance.now();
+
+      function tick(now) {
+        const progress = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        element.textContent = `${prefix}${Math.round(target * eased)}${suffix}`;
+        if (progress < 1) requestAnimationFrame(tick);
+      }
+
+      requestAnimationFrame(tick);
+    }
+
+    const countObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          animateCount(entry.target);
+          countObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.6 });
+
+    document.querySelectorAll('[data-count]').forEach(el => countObserver.observe(el));
+
+    // 7. Ambient AI neural field
+    const particleCanvas = document.getElementById('aiParticleField');
+    const particleContext = particleCanvas?.getContext('2d');
+
+    if (particleCanvas && particleContext && !reducedMotion) {
+      let particles = [];
+      let particleFrame;
+
+      function resizeParticleField() {
+        const ratio = Math.min(window.devicePixelRatio || 1, 2);
+        particleCanvas.width = window.innerWidth * ratio;
+        particleCanvas.height = window.innerHeight * ratio;
+        particleCanvas.style.width = `${window.innerWidth}px`;
+        particleCanvas.style.height = `${window.innerHeight}px`;
+        particleContext.setTransform(ratio, 0, 0, ratio, 0, 0);
+
+        const particleCount = Math.min(58, Math.max(28, Math.floor(window.innerWidth / 24)));
+        particles = Array.from({ length: particleCount }, () => ({
+          x: Math.random() * window.innerWidth,
+          y: Math.random() * window.innerHeight,
+          vx: (Math.random() - 0.5) * 0.18,
+          vy: (Math.random() - 0.5) * 0.18,
+          radius: Math.random() * 1.2 + 0.35
+        }));
+      }
+
+      function drawParticleField() {
+        particleContext.clearRect(0, 0, window.innerWidth, window.innerHeight);
+
+        particles.forEach((particle, index) => {
+          particle.x += particle.vx;
+          particle.y += particle.vy;
+
+          if (particle.x < -20) particle.x = window.innerWidth + 20;
+          if (particle.x > window.innerWidth + 20) particle.x = -20;
+          if (particle.y < -20) particle.y = window.innerHeight + 20;
+          if (particle.y > window.innerHeight + 20) particle.y = -20;
+
+          particleContext.beginPath();
+          particleContext.arc(particle.x, particle.y, particle.radius, 0, Math.PI * 2);
+          particleContext.fillStyle = 'rgba(56, 189, 248, 0.42)';
+          particleContext.fill();
+
+          for (let next = index + 1; next < particles.length; next++) {
+            const neighbor = particles[next];
+            const dx = particle.x - neighbor.x;
+            const dy = particle.y - neighbor.y;
+            const distance = Math.sqrt(dx * dx + dy * dy);
+
+            if (distance < 110) {
+              particleContext.beginPath();
+              particleContext.moveTo(particle.x, particle.y);
+              particleContext.lineTo(neighbor.x, neighbor.y);
+              particleContext.strokeStyle = `rgba(129, 140, 248, ${(1 - distance / 110) * 0.14})`;
+              particleContext.lineWidth = 0.6;
+              particleContext.stroke();
+            }
+          }
+        });
+
+        particleFrame = requestAnimationFrame(drawParticleField);
+      }
+
+      resizeParticleField();
+      window.addEventListener('resize', resizeParticleField);
+      drawParticleField();
+
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) {
+          cancelAnimationFrame(particleFrame);
+        } else {
+          drawParticleField();
+        }
+      });
+    }
+  </script>
 </body>
 
 </html>
